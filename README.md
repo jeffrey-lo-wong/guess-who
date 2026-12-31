@@ -3,7 +3,7 @@
 A two-player online Guess Who web app built for playing over voice chat. Create custom decks by pasting a list of names (with optional photos), share a private room link, flip cards down in 3D, and keep a synced record of clues, scores, and past rounds.
 
 ## Features
-- **Peer-to-Peer Online Play (PeerJS / WebRTC):** Zero accounts, zero database, free static hosting.
+- **Encrypted Online Relay (WSS):** Works reliably across mobile 4G/5G, home Wi-Fi, and strict routers with no accounts or database needed. Room traffic is end-to-end encrypted in the browser with AES-GCM.
 - **Shareable Room Link:** Click **Copy Invite Link** and send it to your partner.
 - **Custom Name Decks:** Bulk-paste names (one per line or comma-separated), save multiple decks in `localStorage`, and export/import as JSON.
 - **Optional Photo Uploads:** Automatically resized & compressed in your browser so decks load quickly and sync smoothly over WebRTC. Cards without photos get crisp monogram avatars.

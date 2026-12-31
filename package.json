@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "lucide-react": "^0.475.0",
-    "peerjs": "^1.5.4",
+    "mqtt": "^5.18.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
